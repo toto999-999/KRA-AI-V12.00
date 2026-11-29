@@ -71443,7 +71443,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "5",
@@ -71479,7 +71479,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "7",
@@ -71497,7 +71497,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "8",
@@ -71595,8 +71595,17 @@
         7
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        6,
+        7,
+        4
+      ]
+    },
+    "manual_result": [
+      6,
+      7,
+      4
+    ]
   },
   {
     "meet_code": "4",
@@ -71641,7 +71650,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "3",
@@ -71713,7 +71722,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "7",
@@ -71767,7 +71776,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "10",
@@ -71829,8 +71838,17 @@
         6
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        9,
+        6,
+        2
+      ]
+    },
+    "manual_result": [
+      9,
+      6,
+      2
+    ]
   },
   {
     "meet_code": "4",
