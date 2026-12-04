@@ -74832,7 +74832,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "3",
@@ -74886,7 +74886,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "6",
@@ -74940,7 +74940,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "9",
@@ -75002,8 +75002,17 @@
         2
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        8,
+        2,
+        5
+      ]
+    },
+    "manual_result": [
+      8,
+      2,
+      5
+    ]
   },
   {
     "meet_code": "2",
@@ -75030,7 +75039,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "2",
@@ -75084,7 +75093,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "5",
@@ -75102,7 +75111,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "6",
@@ -75218,8 +75227,17 @@
         6
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        5,
+        1,
+        4
+      ]
+    },
+    "manual_result": [
+      5,
+      1,
+      4
+    ]
   },
   {
     "meet_code": "2",
@@ -76569,7 +76587,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "3",
         "distance": "1300"
       },
       {
@@ -76645,7 +76663,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "2",
         "distance": "1300"
       },
       {
@@ -76664,7 +76682,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "1",
         "distance": "1300"
       },
       {
@@ -76786,8 +76804,17 @@
         7
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        6,
+        5,
+        1
+      ]
+    },
+    "manual_result": [
+      6,
+      5,
+      1
+    ]
   },
   {
     "meet_code": "3",
