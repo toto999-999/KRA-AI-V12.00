@@ -75300,7 +75300,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "4",
@@ -75336,7 +75336,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "6",
@@ -75390,7 +75390,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "9",
@@ -75452,8 +75452,17 @@
         8
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        8,
+        5,
+        3
+      ]
+    },
+    "manual_result": [
+      8,
+      5,
+      3
+    ]
   },
   {
     "meet_code": "2",
@@ -75480,7 +75489,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "2",
@@ -75498,7 +75507,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "3",
@@ -75606,7 +75615,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "9",
@@ -75668,8 +75677,17 @@
         5
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        1,
+        2,
+        8
+      ]
+    },
+    "manual_result": [
+      1,
+      2,
+      8
+    ]
   },
   {
     "meet_code": "2",
@@ -76917,7 +76935,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "1",
         "distance": "1600"
       },
       {
@@ -76936,7 +76954,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "3",
         "distance": "1600"
       },
       {
@@ -77031,7 +77049,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "2",
         "distance": "1600"
       }
     ],
@@ -77058,8 +77076,17 @@
         6
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        5,
+        11,
+        6
+      ]
+    },
+    "manual_result": [
+      5,
+      11,
+      6
+    ]
   },
   {
     "meet_code": "3",
@@ -77162,7 +77189,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "1",
         "distance": "1300"
       },
       {
@@ -77238,7 +77265,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "2",
         "distance": "1300"
       },
       {
@@ -77257,7 +77284,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "3",
         "distance": "1300"
       },
       {
@@ -77303,8 +77330,17 @@
         3
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        5,
+        9,
+        10
+      ]
+    },
+    "manual_result": [
+      5,
+      9,
+      10
+    ]
   },
   {
     "meet_code": "3",
@@ -77331,7 +77367,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "1",
         "distance": "1300"
       },
       {
@@ -77445,7 +77481,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "2",
         "distance": "1300"
       },
       {
@@ -77521,7 +77557,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-",
+        "actual_ord": "3",
         "distance": "1300"
       }
     ],
@@ -77548,8 +77584,17 @@
         7
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        1,
+        7,
+        11
+      ]
+    },
+    "manual_result": [
+      1,
+      7,
+      11
+    ]
   },
   {
     "meet_code": "3",
