@@ -6,6 +6,9 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
+# =========================================================================
+# 프로그램 명칭: KRA전국 승부예상AI_V12.00 (출마표 직접 크롤링 & 성적 2중 하이브리드 엔진)
+# =========================================================================
 VERSION = "KRA전국 승부예상AI_V12.00"
 API_KEY = os.environ.get("KRA_API_KEY", "")
 URL = "http://apis.data.go.kr/B551015/racedetailresult/getracedetailresult"
@@ -86,6 +89,53 @@ def scrape_kra_timetable_and_distances(date_str):
         
     return timeline_order, dist_map
 
+# 🎯 [신규] 마사회 공식 웹사이트에서 미래 경주 출마표를 직접 크롤링하는 강력한 수집기
+def scrape_chulmapyo_horses(meet_code, date_str, rc_no):
+    url = f"https://race.kra.co.kr/chulmainfo/chulmaDetailInfoChulmapyo.do?Act=02&Sub=1&meet={meet_code}&rcDate={date_str}&rcNo={rc_no}"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://race.kra.co.kr/"
+    }
+    horses = []
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=4) as res:
+            raw = res.read()
+            try: html = raw.decode('utf-8')
+            except: html = raw.decode('euc-kr', errors='ignore')
+
+        tr_blocks = re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.DOTALL | re.IGNORECASE)
+        for tr in tr_blocks:
+            tds = re.findall(r'<td[^>]*>(.*?)</td>', tr, re.DOTALL | re.IGNORECASE)
+            if len(tds) >= 8:
+                clean_tds = [re.sub(r'<[^>]+>', '', td).strip() for td in tds]
+                if clean_tds[0].isdigit() and 1 <= int(clean_tds[0]) <= 20:
+                    gate = clean_tds[0]
+                    name = clean_name(clean_tds[1])
+                    weight = "55.0"
+                    jockey = "기수"
+                    trainer = "조교사"
+                    if len(clean_tds) >= 10:
+                        weight = re.sub(r'[^0-9.]', '', clean_tds[6]) or "55.0"
+                        jockey = clean_name(clean_tds[8])
+                        trainer = clean_name(clean_tds[9])
+                    elif len(clean_tds) >= 8:
+                        weight = re.sub(r'[^0-9.]', '', clean_tds[5]) or "55.0"
+                        jockey = clean_name(clean_tds[6])
+                        trainer = clean_name(clean_tds[7])
+
+                    jockey, trainer = sanitize_jockey_and_trainer(jockey, trainer)
+
+                    horses.append({
+                        "gate": gate, "name": name, "jockey": jockey, "trainer": trainer,
+                        "weight": weight, "track": "양호", "rc_time": "", "past_time": "",
+                        "g1f_time": "", "win_odds": "0", "pre_ord": "", "rc_cnt": "0",
+                        "ord1_cnt": "0", "ord2_cnt": "0", "is_front": False, "actual_ord": "-"
+                    })
+    except:
+        pass
+    return horses
+
 LIVE_TIMELINE_CACHE = {}
 LIVE_DIST_CACHE = {}
 
@@ -99,7 +149,9 @@ def fetch_meet_data(meet_code, meet_name, date_str):
         LIVE_DIST_CACHE[date_str] = d_map
 
     live_dist_map = LIVE_DIST_CACHE.get(date_str, {})
+    t_order = LIVE_TIMELINE_CACHE.get(date_str, [])
 
+    # 1. 공공데이터 API (과거/오늘 경주 결과 조회)
     params = {
         "serviceKey": API_KEY,
         "pageNo": "1",
@@ -110,119 +162,126 @@ def fetch_meet_data(meet_code, meet_name, date_str):
     full_url = f"{URL}?{urllib.parse.urlencode(params)}"
     headers = {"User-Agent": "Mozilla/5.0"}
 
+    races = {}
+
     try:
         req = urllib.request.Request(full_url, headers=headers)
-        with urllib.request.urlopen(req, timeout=6) as response:
+        with urllib.request.urlopen(req, timeout=5) as response:
             xml_data = response.read()
 
         root = ET.fromstring(xml_data)
         items = root.findall(".//item")
-        if not items: return []
+        
+        if items:
+            for it in items:
+                def gv(tag_list):
+                    for t in tag_list:
+                        n = it.find(t)
+                        if n is not None and n.text and n.text.strip(): return n.text.strip()
+                        for child in it:
+                            tag_name = child.tag.split("}")[-1] if "}" in child.tag else child.tag
+                            if tag_name.lower() == t.lower() and child.text and child.text.strip():
+                                return child.text.strip()
+                    return ""
 
-        races = {}
-        for it in items:
-            def gv(tag_list):
-                for t in tag_list:
-                    n = it.find(t)
-                    if n is not None and n.text and n.text.strip(): return n.text.strip()
-                    for child in it:
-                        tag_name = child.tag.split("}")[-1] if "}" in child.tag else child.tag
-                        if tag_name.lower() == t.lower() and child.text and child.text.strip():
-                            return child.text.strip()
-                return ""
+                raw_rc_no = gv(["rcNo", "rc_no"]) or "1"
+                rc_no = str(int(raw_rc_no)) if raw_rc_no.isdigit() else raw_rc_no
+                raw_gate = gv(["chulNo", "chul_no", "gateNo", "hrNo"]) or "0"
+                gate = str(int(raw_gate)) if raw_gate.isdigit() else raw_gate
+                name = clean_name(gv(["hrName", "hr_name"]) or "경주마")
 
-            raw_rc_no = gv(["rcNo", "rc_no"]) or "1"
-            rc_no = str(int(raw_rc_no)) if raw_rc_no.isdigit() else raw_rc_no
-            raw_gate = gv(["chulNo", "chul_no", "gateNo", "hrNo"]) or "0"
-            gate = str(int(raw_gate)) if raw_gate.isdigit() else raw_gate
-            name = clean_name(gv(["hrName", "hr_name"]) or "경주마")
+                raw_jockey = gv(["jkName", "jk_name", "jockeyName", "jockey"]) or "기수"
+                raw_trainer = gv(["trName", "tr_name", "trainerName", "trainer"]) or "조교사"
+                jockey, trainer = sanitize_jockey_and_trainer(raw_jockey, raw_trainer)
 
-            raw_jockey = gv(["jkName", "jk_name", "jockeyName", "jockey"]) or "기수"
-            raw_trainer = gv(["trName", "tr_name", "trainerName", "trainer"]) or "조교사"
-            jockey, trainer = sanitize_jockey_and_trainer(raw_jockey, raw_trainer)
+                raw_dist = gv(["rcDist", "rc_dist", "distance", "dist", "rc_distance"]) or ""
+                clean_dist = re.sub(r'[^0-9]', '', raw_dist)
 
-            raw_dist = gv(["rcDist", "rc_dist", "distance", "dist", "rc_distance"]) or ""
-            clean_dist = re.sub(r'[^0-9]', '', raw_dist)
+                weight = gv(["wgBudam", "wg_budam", "weight"]) or "55.0"
+                track = gv(["track", "track_state", "trackCond", "weather"]) or "양호"
+                rc_time = gv(["rcTime", "rc_time", "record", "rcRecord", "ordTime"]) or ""
+                past_time = gv(["bestRecord", "bestRcTime", "recentRecord", "recentRcTime", "preRcTime"]) or ""
+                g1f_time = gv(["g1f", "g1f_time", "g1fTime", "g1fRecord", "g_1f"]) or ""
+                win_odds = gv(["winOdds", "win_odds", "win_rate", "odds"]) or "0"
+                pre_ord = gv(["preOrd", "pre_ord", "recentOrd", "preRcOrd"]) or ""
+                rc_cnt = gv(["rcCnt", "rc_cnt", "totRcCnt"]) or "0"
+                ord1_cnt = gv(["ord1Cnt", "ord1_cnt", "totOrd1Cnt"]) or "0"
+                ord2_cnt = gv(["ord2Cnt", "ord2_cnt", "totOrd2Cnt"]) or "0"
 
-            weight = gv(["wgBudam", "wg_budam", "weight"]) or "55.0"
-            track = gv(["track", "track_state", "trackCond", "weather"]) or "양호"
-            rc_time = gv(["rcTime", "rc_time", "record", "rcRecord", "ordTime"]) or ""
-            past_time = gv(["bestRecord", "bestRcTime", "recentRecord", "recentRcTime", "preRcTime"]) or ""
-            g1f_time = gv(["g1f", "g1f_time", "g1fTime", "g1fRecord", "g_1f"]) or ""
-            win_odds = gv(["winOdds", "win_odds", "win_rate", "odds"]) or "0"
-            pre_ord = gv(["preOrd", "pre_ord", "recentOrd", "preRcOrd"]) or ""
-            rc_cnt = gv(["rcCnt", "rc_cnt", "totRcCnt"]) or "0"
-            ord1_cnt = gv(["ord1Cnt", "ord1_cnt", "totOrd1Cnt"]) or "0"
-            ord2_cnt = gv(["ord2Cnt", "ord2_cnt", "totOrd2Cnt"]) or "0"
+                s1f_rank = gv(["g1p", "s1f", "g1pRank", "ord1p"]) or ""
+                is_front = False
+                if s1f_rank in ["1", "2", "01", "02"]: is_front = True
+                elif str(pre_ord).strip() in ["1", "2", "01", "02"] and int(gate) <= 4: is_front = True
 
-            s1f_rank = gv(["g1p", "s1f", "g1pRank", "ord1p"]) or ""
-            is_front = False
-            if s1f_rank in ["1", "2", "01", "02"]: is_front = True
-            elif str(pre_ord).strip() in ["1", "2", "01", "02"] and int(gate) <= 4: is_front = True
-
-            # 🎯 [핵심] 모든 마사회 순위 태그를 100% 낚아채는 강력한 순위 추출 엔진
-            ord_no = "-"
-            direct_ord = gv(["ordNo", "ord_no", "ord", "rc_ord", "rcOrd", "rank", "rankNo", "chaksun"])
-            if direct_ord and direct_ord.isdigit() and 0 < int(direct_ord) <= 20:
-                ord_no = str(int(direct_ord))
-            else:
-                # 보조 탐색기 (과거/오늘 경주일 때만 모든 태그 검사)
-                if date_str <= now_kst_str:
-                    for child in it:
-                        tag_low = (child.tag.split("}")[-1] if "}" in child.tag else child.tag).lower()
-                        if any(ex in tag_low for ex in ["pre", "cnt", "s1f", "g1p", "g2p", "g3p", "g4p", "pass", "time", "rec"]):
-                            continue
-                        if any(k in tag_low for k in ["ord", "rank", "plc", "place", "chak"]):
-                            txt = child.text.strip() if child.text else ""
-                            if txt.isdigit() and 0 < int(txt) <= 20:
-                                ord_no = str(int(txt))
-                                break
-
-            # 미래 경주는 절대 착순 인정하지 않음
-            if date_str > now_kst_str:
                 ord_no = "-"
+                direct_ord = gv(["ordNo", "ord_no", "ord", "rc_ord", "rcOrd", "rank", "rankNo", "chaksun"])
+                if direct_ord and direct_ord.isdigit() and 0 < int(direct_ord) <= 20:
+                    ord_no = str(int(direct_ord))
+                else:
+                    if date_str <= now_kst_str:
+                        for child in it:
+                            tag_low = (child.tag.split("}")[-1] if "}" in child.tag else child.tag).lower()
+                            if any(ex in tag_low for ex in ["pre", "cnt", "s1f", "g1p", "g2p", "g3p", "g4p", "pass", "time", "rec"]):
+                                continue
+                            if any(k in tag_low for k in ["ord", "rank", "plc", "place", "chak"]):
+                                txt = child.text.strip() if child.text else ""
+                                if txt.isdigit() and 0 < int(txt) <= 20:
+                                    ord_no = str(int(txt))
+                                    break
 
-            key = f"{meet_name}_{rc_no}_{date_str}"
-            if key not in races:
-                norm_m = get_norm_meet(meet_name)
-                dist_lookup = live_dist_map.get((str(date_str), norm_m, str(int(rc_no))))
-                if not dist_lookup and clean_dist and int(clean_dist) >= 800:
-                    dist_lookup = clean_dist
-                if not dist_lookup:
-                    dist_lookup = "1200"
+                if date_str > now_kst_str:
+                    ord_no = "-"
 
-                races[key] = {
-                    "meet_code": meet_code,
-                    "meet_name": meet_name,
-                    "race_no": rc_no,
-                    "race_date": date_str,
-                    "distance": dist_lookup,
-                    "track": track,
-                    "version": VERSION,
-                    "horses": []
-                }
+                key = f"{meet_name}_{rc_no}_{date_str}"
+                if key not in races:
+                    norm_m = get_norm_meet(meet_name)
+                    dist_lookup = live_dist_map.get((str(date_str), norm_m, str(int(rc_no))))
+                    if not dist_lookup and clean_dist and int(clean_dist) >= 800:
+                        dist_lookup = clean_dist
+                    if not dist_lookup:
+                        dist_lookup = "1200"
 
-            if any(h["gate"] == gate or h["name"] == name for h in races[key]["horses"]):
-                continue
+                    races[key] = {
+                        "meet_code": meet_code, "meet_name": meet_name, "race_no": rc_no,
+                        "race_date": date_str, "distance": dist_lookup, "track": track,
+                        "version": VERSION, "horses": []
+                    }
 
-            races[key]["horses"].append({
-                "gate": gate, "name": name, "jockey": jockey, "trainer": trainer,
-                "weight": weight, "track": track, "rc_time": rc_time, "past_time": past_time,
-                "g1f_time": g1f_time, "win_odds": win_odds, "pre_ord": pre_ord,
-                "rc_cnt": rc_cnt, "ord1_cnt": ord1_cnt, "ord2_cnt": ord2_cnt,
-                "is_front": is_front, "actual_ord": ord_no
-            })
+                if any(h["gate"] == gate or h["name"] == name for h in races[key]["horses"]):
+                    continue
 
-        for r in races.values():
-            norm_m = get_norm_meet(r["meet_name"])
-            real_d = live_dist_map.get((str(r["race_date"]), norm_m, str(int(r["race_no"]))))
-            if real_d:
-                r["distance"] = real_d
+                races[key]["horses"].append({
+                    "gate": gate, "name": name, "jockey": jockey, "trainer": trainer,
+                    "weight": weight, "track": track, "rc_time": rc_time, "past_time": past_time,
+                    "g1f_time": g1f_time, "win_odds": win_odds, "pre_ord": pre_ord,
+                    "rc_cnt": rc_cnt, "ord1_cnt": ord1_cnt, "ord2_cnt": ord2_cnt,
+                    "is_front": is_front, "actual_ord": ord_no
+                })
+    except:
+        pass
 
-        return list(races.values())
+    # 2. 🎯 [핵심] API에 데이터가 전혀 없는 새 경기(미래 출마표)는 마사회 웹에서 직접 크롤링!
+    if not races and t_order:
+        norm_m = get_norm_meet(meet_name)
+        for (r_dt, r_meet, r_no) in t_order:
+            if r_dt == date_str and get_norm_meet(r_meet) == norm_m:
+                scraped_horses = scrape_chulmapyo_horses(meet_code, date_str, r_no)
+                if scraped_horses:
+                    dist_lookup = live_dist_map.get((str(date_str), norm_m, str(int(r_no))), "1200")
+                    key = f"{meet_name}_{r_no}_{date_str}"
+                    races[key] = {
+                        "meet_code": meet_code, "meet_name": meet_name, "race_no": r_no,
+                        "race_date": date_str, "distance": dist_lookup, "track": "양호",
+                        "version": VERSION, "horses": scraped_horses
+                    }
 
-    except Exception as e:
-        return []
+    for r in races.values():
+        norm_m = get_norm_meet(r["meet_name"])
+        real_d = live_dist_map.get((str(r["race_date"]), norm_m, str(int(r["race_no"]))))
+        if real_d:
+            r["distance"] = real_d
+
+    return list(races.values())
 
 def sync_active_races():
     now = datetime.now(KST)
@@ -260,7 +319,7 @@ def sync_active_races():
             target_dates.append(d_obj.strftime("%Y%m%d"))
 
     unique_dates = sorted(list(set(target_dates)))
-    print(f"⚡ 실시간 수집 대상 경마일: {unique_dates}")
+    print(f"⚡ 2중 하이브리드 수집 대상 경마일: {unique_dates}")
 
     for dt in unique_dates:
         t_order, d_map = scrape_kra_timetable_and_distances(dt)
@@ -282,12 +341,13 @@ def sync_active_races():
                     old_race = existing_races[k]
                     if old_race.get("saved_derby"):
                         r["saved_derby"] = old_race["saved_derby"]
+                    if old_race.get("manual_result"):
+                        r["manual_result"] = old_race["manual_result"]
                     for new_h in r.get("horses", []):
                         old_h = next((h for h in old_race.get("horses", []) if str(h.get("gate")) == str(new_h.get("gate"))), None)
                         if old_h:
                             if old_h.get("saved_odds"):
                                 new_h["saved_odds"] = old_h["saved_odds"]
-                            # 새 착순이 아직 미입력('-')인 경우에만 기존 착순 보존
                             if new_h.get("actual_ord") == "-" and old_h.get("actual_ord") not in ["-", "", None]:
                                 new_h["actual_ord"] = old_h.get("actual_ord")
                 existing_races[k] = r
@@ -321,7 +381,7 @@ def main():
     if all_races:
         with open("race_data.json", "w", encoding="utf-8") as f:
             json.dump(all_races, f, ensure_ascii=False, indent=2)
-        print(f"🎉 성공: 동기화 완료! (총 {len(all_races)}개 경주)")
+        print(f"🎉 성공: 2중 하이브리드 동기화 완료! (총 {len(all_races)}개 경주)")
 
 if __name__ == "__main__":
     main()
