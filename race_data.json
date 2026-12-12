@@ -90398,7 +90398,7 @@
         "trainer": "신경호",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90407,7 +90407,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "2",
@@ -90416,7 +90416,7 @@
         "trainer": "김대연",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:22.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90425,7 +90425,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "3",
@@ -90434,7 +90434,7 @@
         "trainer": "박병진",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:17.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90443,7 +90443,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "4",
@@ -90470,7 +90470,7 @@
         "trainer": "강대은",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:17.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90479,7 +90479,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "6",
@@ -90488,7 +90488,7 @@
         "trainer": "고영덕",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90497,7 +90497,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "7",
@@ -90506,7 +90506,7 @@
         "trainer": "김길홍",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:18.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90515,7 +90515,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "8",
@@ -90524,7 +90524,7 @@
         "trainer": "강태종",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90533,7 +90533,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "9",
@@ -90542,7 +90542,7 @@
         "trainer": "김태준",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:13.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90551,7 +90551,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "10",
@@ -90560,7 +90560,7 @@
         "trainer": "박병진",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:23.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90569,7 +90569,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       }
     ],
     "saved_derby": {
@@ -90614,7 +90614,7 @@
         "trainer": "윤호상",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:24.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90623,7 +90623,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "2",
@@ -90632,7 +90632,7 @@
         "trainer": "변용호",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:23.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90641,7 +90641,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "3",
@@ -90650,7 +90650,7 @@
         "trainer": "윤덕상",
         "weight": "59.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:23.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90659,7 +90659,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "4",
@@ -90668,7 +90668,7 @@
         "trainer": "강대은",
         "weight": "51.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:24.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90677,7 +90677,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "5",
@@ -90686,7 +90686,7 @@
         "trainer": "김대연",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:23.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90695,7 +90695,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "6",
@@ -90704,7 +90704,7 @@
         "trainer": "심도연",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:23.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90713,7 +90713,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "7",
@@ -90722,7 +90722,7 @@
         "trainer": "이태용",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:22.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90731,7 +90731,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "8",
@@ -90740,7 +90740,7 @@
         "trainer": "강태종",
         "weight": "57.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:23.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90749,7 +90749,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "9",
@@ -90758,7 +90758,7 @@
         "trainer": "김길홍",
         "weight": "57",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:25.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90767,7 +90767,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "10",
@@ -90776,7 +90776,7 @@
         "trainer": "한상배",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:24.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90785,7 +90785,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       }
     ],
     "saved_derby": {
@@ -90830,7 +90830,7 @@
         "trainer": "변용호",
         "weight": "51.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:33.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90839,7 +90839,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "2",
@@ -90848,7 +90848,7 @@
         "trainer": "한상배",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:34.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90857,7 +90857,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "3",
@@ -90866,7 +90866,7 @@
         "trainer": "심도연",
         "weight": "58.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:34.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90875,7 +90875,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "4",
@@ -90902,7 +90902,7 @@
         "trainer": "김대연",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:33.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90911,7 +90911,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "6",
@@ -90920,7 +90920,7 @@
         "trainer": "박병진",
         "weight": "52",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:32.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90929,7 +90929,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "7",
@@ -90938,7 +90938,7 @@
         "trainer": "강태종",
         "weight": "58.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:32.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90947,7 +90947,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "8",
@@ -90956,7 +90956,7 @@
         "trainer": "한상배",
         "weight": "52",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:33.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90965,7 +90965,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "9",
@@ -90974,7 +90974,7 @@
         "trainer": "윤덕상",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:32.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -90983,7 +90983,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "10",
@@ -90992,7 +90992,7 @@
         "trainer": "강대은",
         "weight": "59",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:33.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91001,7 +91001,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       }
     ],
     "saved_derby": {
@@ -91046,7 +91046,7 @@
         "trainer": "윤덕상",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91055,7 +91055,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "2",
@@ -91064,7 +91064,7 @@
         "trainer": "심도연",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91073,7 +91073,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "3",
@@ -91082,7 +91082,7 @@
         "trainer": "한상배",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91091,16 +91091,16 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "4",
         "name": "황금라인",
-        "jockey": "이성민",
+        "jockey": "문현진",
         "trainer": "이준호",
         "weight": "57.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91109,7 +91109,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "5",
@@ -91118,7 +91118,7 @@
         "trainer": "문성호",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91127,7 +91127,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "6",
@@ -91136,7 +91136,7 @@
         "trainer": "김길홍",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91145,7 +91145,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "7",
@@ -91154,7 +91154,7 @@
         "trainer": "김태준",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91163,7 +91163,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "8",
@@ -91172,7 +91172,7 @@
         "trainer": "이태용",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:44.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91181,7 +91181,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "9",
@@ -91190,7 +91190,7 @@
         "trainer": "강영진",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91199,7 +91199,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "10",
@@ -91208,7 +91208,7 @@
         "trainer": "강대은",
         "weight": "57.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91217,7 +91217,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       }
     ],
     "saved_derby": {
@@ -91262,7 +91262,7 @@
         "trainer": "강영진",
         "weight": "58.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91271,7 +91271,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "2",
@@ -91280,7 +91280,7 @@
         "trainer": "이준호",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91289,7 +91289,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "3",
@@ -91298,7 +91298,7 @@
         "trainer": "최기호",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91307,7 +91307,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "4",
@@ -91316,7 +91316,7 @@
         "trainer": "김길홍",
         "weight": "59",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91325,7 +91325,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "5",
@@ -91334,7 +91334,7 @@
         "trainer": "강태종",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91343,7 +91343,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "6",
@@ -91352,7 +91352,7 @@
         "trainer": "강영진",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91361,7 +91361,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "7",
@@ -91370,7 +91370,7 @@
         "trainer": "변용호",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91379,7 +91379,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "8",
@@ -91388,7 +91388,7 @@
         "trainer": "이태용",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91397,7 +91397,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "9",
@@ -91406,7 +91406,7 @@
         "trainer": "박병진",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91415,16 +91415,16 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "10",
         "name": "한빛제일",
-        "jockey": "이성민",
+        "jockey": "임재광",
         "trainer": "고영덕",
         "weight": "51.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91433,7 +91433,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       }
     ],
     "saved_derby": {
@@ -91478,7 +91478,7 @@
         "trainer": "최기호",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:47.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91487,7 +91487,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "2",
@@ -91496,7 +91496,7 @@
         "trainer": "김길홍",
         "weight": "60",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:46.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91505,7 +91505,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "3",
@@ -91514,7 +91514,7 @@
         "trainer": "이준호",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:46.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91523,7 +91523,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "4",
@@ -91532,7 +91532,7 @@
         "trainer": "강태종",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:47.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91541,7 +91541,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "5",
@@ -91550,7 +91550,7 @@
         "trainer": "박병진",
         "weight": "59",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:45.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91559,7 +91559,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "6",
@@ -91568,7 +91568,7 @@
         "trainer": "이준호",
         "weight": "57",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:47.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91577,7 +91577,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "7",
@@ -91586,7 +91586,7 @@
         "trainer": "박병진",
         "weight": "58",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:46.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91595,7 +91595,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "8",
@@ -91604,7 +91604,7 @@
         "trainer": "문성호",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:47.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91613,7 +91613,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "9",
@@ -91622,7 +91622,7 @@
         "trainer": "이태용",
         "weight": "56.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:47.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91631,7 +91631,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "10",
@@ -91640,7 +91640,7 @@
         "trainer": "심도연",
         "weight": "58.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:47.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -91649,7 +91649,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       }
     ],
     "saved_derby": {
@@ -92360,7 +92360,7 @@
         "trainer": "전승규",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:57.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92369,7 +92369,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "2",
@@ -92378,7 +92378,7 @@
         "trainer": "안병기",
         "weight": "56.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:56.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92387,7 +92387,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "3",
@@ -92396,7 +92396,7 @@
         "trainer": "정하백",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:57.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92405,7 +92405,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "4",
@@ -92414,7 +92414,7 @@
         "trainer": "정호익",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:55.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92423,7 +92423,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "5",
@@ -92432,7 +92432,7 @@
         "trainer": "임채덕",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "2:00.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92441,7 +92441,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "6",
@@ -92450,7 +92450,7 @@
         "trainer": "김동균",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:58.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92459,7 +92459,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "7",
@@ -92468,7 +92468,7 @@
         "trainer": "성상현",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:57.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92477,7 +92477,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "8",
@@ -92486,7 +92486,7 @@
         "trainer": "정호익",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:58.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92495,7 +92495,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "9",
@@ -92504,7 +92504,7 @@
         "trainer": "최영주",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:58.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92513,7 +92513,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "10",
@@ -92522,7 +92522,7 @@
         "trainer": "백종수",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:58.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92531,7 +92531,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       }
     ],
     "saved_derby": {
@@ -92576,7 +92576,7 @@
         "trainer": "임채덕",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:54.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92585,7 +92585,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "2",
@@ -92594,7 +92594,7 @@
         "trainer": "백종수",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:53.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92603,7 +92603,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "3",
@@ -92612,7 +92612,7 @@
         "trainer": "이관호",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:53.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92621,7 +92621,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "4",
@@ -92630,7 +92630,7 @@
         "trainer": "배휴준",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:52.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92639,7 +92639,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "5",
@@ -92648,7 +92648,7 @@
         "trainer": "조현수",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:52.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92657,7 +92657,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "6",
@@ -92666,7 +92666,7 @@
         "trainer": "문병기",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:52.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92675,7 +92675,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "7",
@@ -92684,7 +92684,7 @@
         "trainer": "정하백",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:51.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92693,7 +92693,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "8",
@@ -92702,7 +92702,7 @@
         "trainer": "홍윤화",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:52.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92711,7 +92711,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "9",
@@ -92720,7 +92720,7 @@
         "trainer": "송문길",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:52.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92729,7 +92729,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       }
     ],
     "saved_derby": {
@@ -92774,7 +92774,7 @@
         "trainer": "박윤규",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:16.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92783,7 +92783,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "11"
       },
       {
         "gate": "2",
@@ -92792,7 +92792,7 @@
         "trainer": "서홍수",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:16.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92801,7 +92801,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "3",
@@ -92810,7 +92810,7 @@
         "trainer": "이신우",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92819,7 +92819,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "4",
@@ -92828,7 +92828,7 @@
         "trainer": "안병기",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92837,7 +92837,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "5",
@@ -92846,7 +92846,7 @@
         "trainer": "이준철",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92855,7 +92855,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "6",
@@ -92864,7 +92864,7 @@
         "trainer": "서인석",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92873,7 +92873,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "7",
@@ -92882,7 +92882,7 @@
         "trainer": "성상현",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92891,7 +92891,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "8",
@@ -92900,7 +92900,7 @@
         "trainer": "이관호",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:16.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92909,7 +92909,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "9",
@@ -92918,7 +92918,7 @@
         "trainer": "성상현",
         "weight": "54",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92927,7 +92927,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "10",
@@ -92936,7 +92936,7 @@
         "trainer": "정하백",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92945,7 +92945,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "11",
@@ -92954,7 +92954,7 @@
         "trainer": "차우호",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -92963,7 +92963,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       }
     ],
     "saved_derby": {
@@ -93008,7 +93008,7 @@
         "trainer": "박병일",
         "weight": "57",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:28.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93017,7 +93017,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "2",
@@ -93026,7 +93026,7 @@
         "trainer": "안병기",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:28.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93035,7 +93035,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "3",
@@ -93044,7 +93044,7 @@
         "trainer": "서인석",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:28.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93053,7 +93053,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "4",
@@ -93062,7 +93062,7 @@
         "trainer": "함완식",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:28.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93071,7 +93071,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "5",
@@ -93080,7 +93080,7 @@
         "trainer": "홍윤화",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93089,7 +93089,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "6",
@@ -93098,7 +93098,7 @@
         "trainer": "박재우",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93107,7 +93107,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "7",
@@ -93116,7 +93116,7 @@
         "trainer": "송문길",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93125,7 +93125,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "8",
@@ -93134,7 +93134,7 @@
         "trainer": "성상현",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:29.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93143,7 +93143,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "9",
@@ -93152,7 +93152,7 @@
         "trainer": "신삼영",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93161,7 +93161,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "10",
@@ -93170,7 +93170,7 @@
         "trainer": "서인석",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:29.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93179,7 +93179,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "11"
       },
       {
         "gate": "11",
@@ -93188,7 +93188,7 @@
         "trainer": "박윤규",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:28.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93197,7 +93197,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       }
     ],
     "saved_derby": {
@@ -93242,7 +93242,7 @@
         "trainer": "이동국",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:41.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93251,7 +93251,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "2",
@@ -93260,7 +93260,7 @@
         "trainer": "백종수",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93269,7 +93269,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "3",
@@ -93278,7 +93278,7 @@
         "trainer": "서홍수",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:40.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93287,7 +93287,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "4",
@@ -93296,7 +93296,7 @@
         "trainer": "서인석",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93305,7 +93305,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "5",
@@ -93314,7 +93314,7 @@
         "trainer": "이신우",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:40.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93323,7 +93323,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "6",
@@ -93332,7 +93332,7 @@
         "trainer": "전승규",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:41.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93341,7 +93341,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "7",
@@ -93350,7 +93350,7 @@
         "trainer": "송문길",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93359,7 +93359,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "8",
@@ -93368,7 +93368,7 @@
         "trainer": "최영주",
         "weight": "57",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:41.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93377,7 +93377,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       }
     ],
     "saved_derby": {
@@ -93422,7 +93422,7 @@
         "trainer": "이동국",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:42.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93431,7 +93431,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "2",
@@ -93440,7 +93440,7 @@
         "trainer": "문병기",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:40.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93449,7 +93449,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "3",
@@ -93458,7 +93458,7 @@
         "trainer": "이준철",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:41.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93467,7 +93467,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "4",
@@ -93476,7 +93476,7 @@
         "trainer": "리카디",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:39.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93485,7 +93485,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "5",
@@ -93494,7 +93494,7 @@
         "trainer": "박지헌",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:40.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93503,7 +93503,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "6",
@@ -93512,7 +93512,7 @@
         "trainer": "백종수",
         "weight": "57.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:44.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93521,7 +93521,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "7",
@@ -93530,7 +93530,7 @@
         "trainer": "서인석",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:39.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93539,7 +93539,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "8",
@@ -93548,7 +93548,7 @@
         "trainer": "강환민",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:43.3",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93557,7 +93557,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       }
     ],
     "saved_derby": {
@@ -93602,7 +93602,7 @@
         "trainer": "이신우",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93611,7 +93611,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "2",
@@ -93620,7 +93620,7 @@
         "trainer": "강성오",
         "weight": "51.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:26.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93629,7 +93629,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       },
       {
         "gate": "3",
@@ -93638,7 +93638,7 @@
         "trainer": "송문길",
         "weight": "52",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93647,7 +93647,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "4",
@@ -93656,7 +93656,7 @@
         "trainer": "조현수",
         "weight": "51",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93665,7 +93665,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "5",
@@ -93674,7 +93674,7 @@
         "trainer": "이강서",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93683,7 +93683,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "6",
@@ -93692,7 +93692,7 @@
         "trainer": "토니",
         "weight": "55",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:31.0",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93701,7 +93701,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "11"
       },
       {
         "gate": "7",
@@ -93710,7 +93710,7 @@
         "trainer": "이관호",
         "weight": "54.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:26.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93719,7 +93719,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "8",
@@ -93728,7 +93728,7 @@
         "trainer": "김동균",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:26.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93737,7 +93737,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "9",
@@ -93746,7 +93746,7 @@
         "trainer": "토니",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:26.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93755,7 +93755,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "10",
@@ -93764,7 +93764,7 @@
         "trainer": "최영주",
         "weight": "57.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:25.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93773,7 +93773,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "11",
@@ -93782,7 +93782,7 @@
         "trainer": "강환민",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:27.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93791,7 +93791,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       }
     ],
     "saved_derby": {
@@ -93836,7 +93836,7 @@
         "trainer": "이준철",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93845,7 +93845,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "8"
       },
       {
         "gate": "2",
@@ -93854,7 +93854,7 @@
         "trainer": "안병기",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:13.6",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93863,7 +93863,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "3",
@@ -93872,7 +93872,7 @@
         "trainer": "서홍수",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.7",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93881,7 +93881,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "9"
       },
       {
         "gate": "4",
@@ -93890,7 +93890,7 @@
         "trainer": "박천서",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93899,7 +93899,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "4"
       },
       {
         "gate": "5",
@@ -93908,7 +93908,7 @@
         "trainer": "강성오",
         "weight": "*52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.8",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93917,7 +93917,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "10"
       },
       {
         "gate": "6",
@@ -93926,7 +93926,7 @@
         "trainer": "심승태",
         "weight": "56",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:13.9",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93935,7 +93935,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "7",
@@ -93944,7 +93944,7 @@
         "trainer": "정호익",
         "weight": "53",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:13.2",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93953,7 +93953,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "8",
@@ -93962,7 +93962,7 @@
         "trainer": "이준철",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:15.1",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93971,7 +93971,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "7"
       },
       {
         "gate": "9",
@@ -93980,7 +93980,7 @@
         "trainer": "송문길",
         "weight": "53.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:16.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -93989,7 +93989,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "11"
       },
       {
         "gate": "10",
@@ -93998,7 +93998,7 @@
         "trainer": "신삼영",
         "weight": "52.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.5",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -94007,7 +94007,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "6"
       },
       {
         "gate": "11",
@@ -94016,7 +94016,7 @@
         "trainer": "토니",
         "weight": "55.5",
         "track": "양호",
-        "rc_time": "-",
+        "rc_time": "1:14.4",
         "past_time": "",
         "g1f_time": "",
         "win_odds": "0",
@@ -94025,7 +94025,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "5"
       }
     ],
     "saved_derby": {
