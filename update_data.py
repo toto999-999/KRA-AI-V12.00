@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 # =========================================================================
-# 프로그램 명칭: KRA전국 승부예상AI_V12.00 (출마표 직접 크롤링 & 성적 2중 하이브리드 엔진)
+# 프로그램 명칭: KRA전국 승부예상AI_V12.00 (출마표 직속 크롤링 & 실시간 거리 엔진)
 # =========================================================================
 VERSION = "KRA전국 승부예상AI_V12.00"
 API_KEY = os.environ.get("KRA_API_KEY", "")
@@ -62,41 +62,16 @@ def get_norm_meet(name):
     if name in ["부산경남", "영천", "부경"]: return "부산경남"
     return name
 
-def scrape_kra_timetable_and_distances(date_str):
-    url = f"https://todayrace.kra.co.kr/race/raceTimeTable.do?searchDate={date_str}"
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-    timeline_order = []
-    dist_map = {}
-    
-    try:
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=4) as res:
-            html = res.read().decode('utf-8', errors='ignore')
-        
-        matches = re.findall(r'(제주|서울|부경|부산경남|영천)\s*(\d+)경주.*?(\d{3,4})\s*M', html, re.DOTALL)
-        for idx, (m_name, r_no, dist) in enumerate(matches):
-            norm_meet = "부산경남" if m_name in ["부경", "영천"] else m_name
-            r_num = str(int(r_no))
-            dist_map[(str(date_str), norm_meet, r_num)] = dist
-            if m_name == "영천":
-                dist_map[(str(date_str), "영천", r_num)] = dist
-
-            item_tuple = (str(date_str), norm_meet, r_num)
-            if item_tuple not in timeline_order:
-                timeline_order.append(item_tuple)
-    except:
-        pass
-        
-    return timeline_order, dist_map
-
-# 🎯 [신규] 마사회 공식 웹사이트에서 미래 경주 출마표를 직접 크롤링하는 강력한 수집기
-def scrape_chulmapyo_horses(meet_code, date_str, rc_no):
+# 🎯 [핵심] 각 경주별 페이지에서 진짜 거리(m)와 출전마를 1:1로 정확하게 낚아채는 직속 수집기
+def scrape_chulmapyo_race_direct(meet_code, date_str, rc_no):
     url = f"https://race.kra.co.kr/chulmainfo/chulmaDetailInfoChulmapyo.do?Act=02&Sub=1&meet={meet_code}&rcDate={date_str}&rcNo={rc_no}"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://race.kra.co.kr/"
     }
     horses = []
+    race_distance = None
+
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=4) as res:
@@ -104,6 +79,16 @@ def scrape_chulmapyo_horses(meet_code, date_str, rc_no):
             try: html = raw.decode('utf-8')
             except: html = raw.decode('euc-kr', errors='ignore')
 
+        # 1. 🎯 페이지 상단 제목에서 진짜 거리(m) 단독 추출 (오차 0%)
+        dist_match = re.search(r'제\s*' + str(int(rc_no)) + r'\s*경주[^\n\r<]*?(\d{3,4})\s*M', html, re.IGNORECASE)
+        if not dist_match:
+            dist_match = re.search(r'(\d{3,4})\s*M', html[:4000], re.IGNORECASE)
+        if dist_match:
+            clean_d = dist_match.group(1)
+            if 800 <= int(clean_d) <= 3000:
+                race_distance = clean_d
+
+        # 2. 출전마 명단 추출
         tr_blocks = re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.DOTALL | re.IGNORECASE)
         for tr in tr_blocks:
             tds = re.findall(r'<td[^>]*>(.*?)</td>', tr, re.DOTALL | re.IGNORECASE)
@@ -134,24 +119,13 @@ def scrape_chulmapyo_horses(meet_code, date_str, rc_no):
                     })
     except:
         pass
-    return horses
 
-LIVE_TIMELINE_CACHE = {}
-LIVE_DIST_CACHE = {}
+    return horses, race_distance
 
 def fetch_meet_data(meet_code, meet_name, date_str):
-    global LIVE_TIMELINE_CACHE, LIVE_DIST_CACHE
     now_kst_str = datetime.now(KST).strftime("%Y%m%d")
 
-    if date_str not in LIVE_DIST_CACHE:
-        t_order, d_map = scrape_kra_timetable_and_distances(date_str)
-        LIVE_TIMELINE_CACHE[date_str] = t_order
-        LIVE_DIST_CACHE[date_str] = d_map
-
-    live_dist_map = LIVE_DIST_CACHE.get(date_str, {})
-    t_order = LIVE_TIMELINE_CACHE.get(date_str, [])
-
-    # 1. 공공데이터 API (과거/오늘 경주 결과 조회)
+    # 1. 과거 경기 결과 (공공데이터 성적표 API 우선 조회)
     params = {
         "serviceKey": API_KEY,
         "pageNo": "1",
@@ -234,16 +208,10 @@ def fetch_meet_data(meet_code, meet_name, date_str):
 
                 key = f"{meet_name}_{rc_no}_{date_str}"
                 if key not in races:
-                    norm_m = get_norm_meet(meet_name)
-                    dist_lookup = live_dist_map.get((str(date_str), norm_m, str(int(rc_no))))
-                    if not dist_lookup and clean_dist and int(clean_dist) >= 800:
-                        dist_lookup = clean_dist
-                    if not dist_lookup:
-                        dist_lookup = "1200"
-
+                    dist_val = clean_dist if clean_dist and int(clean_dist) >= 800 else "1200"
                     races[key] = {
                         "meet_code": meet_code, "meet_name": meet_name, "race_no": rc_no,
-                        "race_date": date_str, "distance": dist_lookup, "track": track,
+                        "race_date": date_str, "distance": dist_val, "track": track,
                         "version": VERSION, "horses": []
                     }
 
@@ -260,26 +228,27 @@ def fetch_meet_data(meet_code, meet_name, date_str):
     except:
         pass
 
-    # 2. 🎯 [핵심] API에 데이터가 전혀 없는 새 경기(미래 출마표)는 마사회 웹에서 직접 크롤링!
-    if not races and t_order:
-        norm_m = get_norm_meet(meet_name)
-        for (r_dt, r_meet, r_no) in t_order:
-            if r_dt == date_str and get_norm_meet(r_meet) == norm_m:
-                scraped_horses = scrape_chulmapyo_horses(meet_code, date_str, r_no)
-                if scraped_horses:
-                    dist_lookup = live_dist_map.get((str(date_str), norm_m, str(int(r_no))), "1200")
-                    key = f"{meet_name}_{r_no}_{date_str}"
-                    races[key] = {
-                        "meet_code": meet_code, "meet_name": meet_name, "race_no": r_no,
-                        "race_date": date_str, "distance": dist_lookup, "track": "양호",
-                        "version": VERSION, "horses": scraped_horses
-                    }
-
-    for r in races.values():
-        norm_m = get_norm_meet(r["meet_name"])
-        real_d = live_dist_map.get((str(r["race_date"]), norm_m, str(int(r["race_no"]))))
-        if real_d:
-            r["distance"] = real_d
+    # 2. 🎯 [핵심 개선] 성적표 API가 빈 데이터인 새 경기 ➔ 출마표 상세 페이지 직속 크롤링!
+    if not races:
+        # 1경주부터 최대 16경주까지 순서대로 탐색 (출마표가 끝나는 즉시 루프 탈출)
+        consecutive_empty = 0
+        for r_num in range(1, 17):
+            rc_str = str(r_num)
+            scraped_horses, exact_dist = scrape_chulmapyo_race_direct(meet_code, date_str, rc_str)
+            if scraped_horses:
+                consecutive_empty = 0
+                key = f"{meet_name}_{rc_str}_{date_str}"
+                races[key] = {
+                    "meet_code": meet_code, "meet_name": meet_name, "race_no": rc_str,
+                    "race_date": date_str, "distance": exact_dist or "1200", "track": "양호",
+                    "version": VERSION, "horses": scraped_horses
+                }
+            else:
+                consecutive_empty += 1
+                if r_num == 1: # 1경주부터 없으면 오늘 이 경마장은 경주 없음!
+                    break
+                if consecutive_empty >= 2: # 2연속 경주 없으면 당일 경주 끝!
+                    break
 
     return list(races.values())
 
@@ -303,42 +272,32 @@ def sync_active_races():
 
     target_dates = []
     
-    # 1. 지난 7일 중 경마일(금/토/일) 추출 (실제 결과 업데이트)
+    # 1. 지난 7일 중 경마일 (결과 업데이트)
     for i in range(7, 0, -1):
         d_obj = now - timedelta(days=i)
         if d_obj.weekday() in [4, 5, 6]:
             target_dates.append(d_obj.strftime("%Y%m%d"))
             
-    # 2. 오늘 날짜 추가
+    # 2. 오늘 날짜 추가 (목요일 등)
     target_dates.append(now.strftime("%Y%m%d"))
     
-    # 3. 다가오는 금/토/일 출마표 추가
+    # 3. 이번 주말 경마일 (금/토/일 출마표)
     for i in range(1, 5):
         d_obj = now + timedelta(days=i)
-        if d_obj.weekday() in [4, 5, 6]:
+        if d_obj.weekday() in [3, 4, 5, 6]: # 목, 금, 토, 일
             target_dates.append(d_obj.strftime("%Y%m%d"))
 
     unique_dates = sorted(list(set(target_dates)))
-    print(f"⚡ 2중 하이브리드 수집 대상 경마일: {unique_dates}")
+    print(f"⚡ 직속 실시간 수집 대상 경마일: {unique_dates}")
 
     for dt in unique_dates:
-        t_order, d_map = scrape_kra_timetable_and_distances(dt)
-        LIVE_TIMELINE_CACHE[dt] = t_order
-        LIVE_DIST_CACHE[dt] = d_map
-
         for m_code, m_name in MEET_CONFIG:
             res = fetch_meet_data(m_code, m_name, dt)
             for r in res:
-                norm_m = get_norm_meet(r.get("meet_name"))
-                real_d = d_map.get((str(dt), norm_m, str(int(r.get("race_no")))))
-                if real_d:
-                    r["distance"] = real_d
-                    for h in r.get("horses", []):
-                        h["distance"] = real_d
-
                 k = f"{r.get('race_date')}_{r.get('meet_name')}_{r.get('race_no')}"
                 if k in existing_races:
                     old_race = existing_races[k]
+                    # 사용자가 입력해 둔 더비온 패드와 배당 보존
                     if old_race.get("saved_derby"):
                         r["saved_derby"] = old_race["saved_derby"]
                     if old_race.get("manual_result"):
@@ -354,21 +313,14 @@ def sync_active_races():
 
     final_list = [r for k, r in existing_races.items() if str(r.get("race_date", "")) >= cutoff_date]
     
-    def get_timeline_weight(race_item):
-        dt = race_item["race_date"]
-        m = get_norm_meet(race_item["meet_name"])
-        r_no = str(int(race_item["race_no"]))
-        
-        if dt in LIVE_TIMELINE_CACHE:
-            t_list = LIVE_TIMELINE_CACHE[dt]
-            target_tuple = (dt, m, r_no)
-            if target_tuple in t_list:
-                return t_list.index(target_tuple)
-        
-        meet_fallback = {"제주": 1, "부산경남": 2, "영천": 2, "서울": 3}
-        return 9999 + (meet_fallback.get(race_item["meet_name"], 9) * 100) + int(race_item["race_no"])
+    # 정렬: 날짜순 ➔ 경마장순(제주➔부경➔서울) ➔ 경주번호순
+    meet_order = {"제주": 1, "부산경남": 2, "영천": 2, "서울": 3}
+    final_list.sort(key=lambda x: (
+        x.get("race_date", ""),
+        meet_order.get(x.get("meet_name"), 9),
+        int(x.get("race_no", 99))
+    ))
 
-    final_list.sort(key=lambda x: (x["race_date"], get_timeline_weight(x)))
     return final_list
 
 def main():
@@ -381,7 +333,7 @@ def main():
     if all_races:
         with open("race_data.json", "w", encoding="utf-8") as f:
             json.dump(all_races, f, ensure_ascii=False, indent=2)
-        print(f"🎉 성공: 2중 하이브리드 동기화 완료! (총 {len(all_races)}개 경주)")
+        print(f"🎉 성공: 직속 크롤링 및 거리 자동 동기화 완료! (총 {len(all_races)}개 경주)")
 
 if __name__ == "__main__":
     main()
