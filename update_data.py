@@ -1,13 +1,14 @@
 import os
 import json
 import re
+import ssl
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 # =========================================================================
-# 프로그램 명칭: KRA전국 승부예상AI_V12.00 (출마표 직속 크롤링 & 실시간 거리 엔진)
+# 프로그램 명칭: KRA전국 승부예상AI_V12.00 (SSL 통과 & 출마표 직속 크롤링 엔진)
 # =========================================================================
 VERSION = "KRA전국 승부예상AI_V12.00"
 API_KEY = os.environ.get("KRA_API_KEY", "")
@@ -62,9 +63,9 @@ def get_norm_meet(name):
     if name in ["부산경남", "영천", "부경"]: return "부산경남"
     return name
 
-# 🎯 [핵심] 각 경주별 페이지에서 진짜 거리(m)와 출전마를 1:1로 정확하게 낚아채는 직속 수집기
+# 🎯 [핵심] SSL 보안 통과 + 경주별 전용 출마표에서 진짜 거리와 말 명단 1:1 수집
 def scrape_chulmapyo_race_direct(meet_code, date_str, rc_no):
-    url = f"https://race.kra.co.kr/chulmainfo/chulmaDetailInfoChulmapyo.do?Act=02&Sub=1&meet={meet_code}&rcDate={date_str}&rcNo={rc_no}"
+    url = f"https://race.kra.co.kr/chulmainfo/chulmaDetailInfoChulmapyo.do?meet={meet_code}&rcDate={date_str}&rcNo={rc_no}"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://race.kra.co.kr/"
@@ -73,13 +74,15 @@ def scrape_chulmapyo_race_direct(meet_code, date_str, rc_no):
     race_distance = None
 
     try:
+        # 🎯 SSL 보안 인증 우회 (해외 서버 차단 방지)
+        ssl_ctx = ssl._create_unverified_context()
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=4) as res:
+        with urllib.request.urlopen(req, context=ssl_ctx, timeout=8) as res:
             raw = res.read()
             try: html = raw.decode('utf-8')
             except: html = raw.decode('euc-kr', errors='ignore')
 
-        # 1. 🎯 페이지 상단 제목에서 진짜 거리(m) 단독 추출 (오차 0%)
+        # 1. 페이지 제목에서 진짜 거리(m) 추출
         dist_match = re.search(r'제\s*' + str(int(rc_no)) + r'\s*경주[^\n\r<]*?(\d{3,4})\s*M', html, re.IGNORECASE)
         if not dist_match:
             dist_match = re.search(r'(\d{3,4})\s*M', html[:4000], re.IGNORECASE)
@@ -117,7 +120,7 @@ def scrape_chulmapyo_race_direct(meet_code, date_str, rc_no):
                         "g1f_time": "", "win_odds": "0", "pre_ord": "", "rc_cnt": "0",
                         "ord1_cnt": "0", "ord2_cnt": "0", "is_front": False, "actual_ord": "-"
                     })
-    except:
+    except Exception as e:
         pass
 
     return horses, race_distance
@@ -125,7 +128,7 @@ def scrape_chulmapyo_race_direct(meet_code, date_str, rc_no):
 def fetch_meet_data(meet_code, meet_name, date_str):
     now_kst_str = datetime.now(KST).strftime("%Y%m%d")
 
-    # 1. 과거 경기 결과 (공공데이터 성적표 API 우선 조회)
+    # 1. 성적표 API (과거 경기 결과 수집)
     params = {
         "serviceKey": API_KEY,
         "pageNo": "1",
@@ -140,7 +143,7 @@ def fetch_meet_data(meet_code, meet_name, date_str):
 
     try:
         req = urllib.request.Request(full_url, headers=headers)
-        with urllib.request.urlopen(req, timeout=5) as response:
+        with urllib.request.urlopen(req, timeout=6) as response:
             xml_data = response.read()
 
         root = ET.fromstring(xml_data)
@@ -228,9 +231,8 @@ def fetch_meet_data(meet_code, meet_name, date_str):
     except:
         pass
 
-    # 2. 🎯 [핵심 개선] 성적표 API가 빈 데이터인 새 경기 ➔ 출마표 상세 페이지 직속 크롤링!
+    # 2. 🎯 API에 없는 새 경기 ➔ 웹 출마표 직접 크롤링!
     if not races:
-        # 1경주부터 최대 16경주까지 순서대로 탐색 (출마표가 끝나는 즉시 루프 탈출)
         consecutive_empty = 0
         for r_num in range(1, 17):
             rc_str = str(r_num)
@@ -243,11 +245,12 @@ def fetch_meet_data(meet_code, meet_name, date_str):
                     "race_date": date_str, "distance": exact_dist or "1200", "track": "양호",
                     "version": VERSION, "horses": scraped_horses
                 }
+                print(f"✅ 새 출마표 수집 성공: [{meet_name}] {rc_str}R ({exact_dist or '1200'}m) - {len(scraped_horses)}두")
             else:
                 consecutive_empty += 1
-                if r_num == 1: # 1경주부터 없으면 오늘 이 경마장은 경주 없음!
+                if r_num == 1:
                     break
-                if consecutive_empty >= 2: # 2연속 경주 없으면 당일 경주 끝!
+                if consecutive_empty >= 2:
                     break
 
     return list(races.values())
@@ -272,23 +275,23 @@ def sync_active_races():
 
     target_dates = []
     
-    # 1. 지난 7일 중 경마일 (결과 업데이트)
+    # 지난 7일 중 경마일(결과 확정용)
     for i in range(7, 0, -1):
         d_obj = now - timedelta(days=i)
         if d_obj.weekday() in [4, 5, 6]:
             target_dates.append(d_obj.strftime("%Y%m%d"))
             
-    # 2. 오늘 날짜 추가 (목요일 등)
+    # 오늘 날짜
     target_dates.append(now.strftime("%Y%m%d"))
     
-    # 3. 이번 주말 경마일 (금/토/일 출마표)
+    # 이번 주말 경마일 (금/토/일 출마표)
     for i in range(1, 5):
         d_obj = now + timedelta(days=i)
-        if d_obj.weekday() in [3, 4, 5, 6]: # 목, 금, 토, 일
+        if d_obj.weekday() in [3, 4, 5, 6]:
             target_dates.append(d_obj.strftime("%Y%m%d"))
 
     unique_dates = sorted(list(set(target_dates)))
-    print(f"⚡ 직속 실시간 수집 대상 경마일: {unique_dates}")
+    print(f"⚡ 실시간 수집 대상 경마일: {unique_dates}")
 
     for dt in unique_dates:
         for m_code, m_name in MEET_CONFIG:
@@ -297,7 +300,6 @@ def sync_active_races():
                 k = f"{r.get('race_date')}_{r.get('meet_name')}_{r.get('race_no')}"
                 if k in existing_races:
                     old_race = existing_races[k]
-                    # 사용자가 입력해 둔 더비온 패드와 배당 보존
                     if old_race.get("saved_derby"):
                         r["saved_derby"] = old_race["saved_derby"]
                     if old_race.get("manual_result"):
@@ -313,7 +315,6 @@ def sync_active_races():
 
     final_list = [r for k, r in existing_races.items() if str(r.get("race_date", "")) >= cutoff_date]
     
-    # 정렬: 날짜순 ➔ 경마장순(제주➔부경➔서울) ➔ 경주번호순
     meet_order = {"제주": 1, "부산경남": 2, "영천": 2, "서울": 3}
     final_list.sort(key=lambda x: (
         x.get("race_date", ""),
@@ -333,7 +334,7 @@ def main():
     if all_races:
         with open("race_data.json", "w", encoding="utf-8") as f:
             json.dump(all_races, f, ensure_ascii=False, indent=2)
-        print(f"🎉 성공: 직속 크롤링 및 거리 자동 동기화 완료! (총 {len(all_races)}개 경주)")
+        print(f"🎉 성공: 동기화 완료! (총 {len(all_races)}개 경주)")
 
 if __name__ == "__main__":
     main()
