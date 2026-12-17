@@ -80,7 +80,6 @@
             text-align: center; color: #0284c7; outline: none; background: transparent;
         }
 
-        /* 🎯 더비온 2.0 원터치 승부패드 스타일 */
         .derby-pad-card {
             background: linear-gradient(135deg, #0f172a, #1e293b); color: white;
             border-radius: 14px; padding: 14px; margin-bottom: 14px; box-shadow: 0 4px 15px rgba(15, 23, 42, 0.25);
@@ -134,7 +133,6 @@
             font-size: 0.76rem; font-weight: bold; line-height: 1.5; color: #e2e8f0;
         }
 
-        /* 7대 승식 최적 마권 카드 */
         .bet-matrix-card {
             background: #ffffff; border: 2px solid #0284c7; border-radius: 14px; padding: 14px; margin-bottom: 14px;
             box-shadow: 0 4px 15px rgba(2, 132, 199, 0.12);
@@ -633,7 +631,6 @@
             }
         }
 
-        // 🎯 [오타 완벽 수정됨] (pred||[])
         function calculateDerbyMatrix() {
             const race = allRaceData[currentRaceIdx];
             if (!race) return;
@@ -945,7 +942,8 @@
                 dateSelect.appendChild(opt);
             });
 
-            const defaultDate = uniqueDates[0];
+            // 🎯 [핵심] 가장 옛날 날짜 대신 항상 '가장 최신 날짜'를 기본 화면으로 자동 선택!
+            const defaultDate = uniqueDates[uniqueDates.length - 1];
             dateSelect.value = defaultDate;
             populateRaceSelect(defaultDate);
         }
