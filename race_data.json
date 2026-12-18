@@ -98859,7 +98859,7 @@
         "ord1_cnt": "2",
         "ord2_cnt": "6",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "2",
@@ -98877,7 +98877,7 @@
         "ord1_cnt": "3",
         "ord2_cnt": "1",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "3",
@@ -98931,7 +98931,7 @@
         "ord1_cnt": "3",
         "ord2_cnt": "2",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "6",
@@ -99047,8 +99047,17 @@
         7
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        1,
+        5,
+        2
+      ]
+    },
+    "manual_result": [
+      1,
+      5,
+      2
+    ]
   },
   {
     "meet_code": "2",
@@ -99111,7 +99120,7 @@
         "ord1_cnt": "5",
         "ord2_cnt": "5",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "4",
@@ -99147,7 +99156,7 @@
         "ord1_cnt": "4",
         "ord2_cnt": "6",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "6",
@@ -99201,7 +99210,7 @@
         "ord1_cnt": "2",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "9",
@@ -99263,8 +99272,17 @@
         5
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        3,
+        5,
+        8
+      ]
+    },
+    "manual_result": [
+      3,
+      5,
+      8
+    ]
   },
   {
     "meet_code": "2",
@@ -99345,7 +99363,7 @@
         "ord1_cnt": "7",
         "ord2_cnt": "4",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "5",
@@ -99399,7 +99417,7 @@
         "ord1_cnt": "11",
         "ord2_cnt": "16",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "8",
@@ -99453,7 +99471,7 @@
         "ord1_cnt": "4",
         "ord2_cnt": "5",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       }
     ],
     "saved_derby": {
@@ -99479,8 +99497,17 @@
         2
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        4,
+        10,
+        7
+      ]
+    },
+    "manual_result": [
+      4,
+      10,
+      7
+    ]
   },
   {
     "meet_code": "2",
@@ -100785,7 +100812,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "2",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "7",
@@ -100821,7 +100848,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "2",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "9",
@@ -100875,7 +100902,7 @@
         "ord1_cnt": "1",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       }
     ],
     "saved_derby": {
@@ -100901,8 +100928,17 @@
         9
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        6,
+        11,
+        8
+      ]
+    },
+    "manual_result": [
+      6,
+      11,
+      8
+    ]
   },
   {
     "meet_code": "3",
@@ -100965,7 +101001,7 @@
         "ord1_cnt": "1",
         "ord2_cnt": "2",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "4",
@@ -101055,7 +101091,7 @@
         "ord1_cnt": "1",
         "ord2_cnt": "4",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "9",
@@ -101109,7 +101145,7 @@
         "ord1_cnt": "1",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       }
     ],
     "saved_derby": {
@@ -101135,8 +101171,17 @@
         11
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        3,
+        11,
+        8
+      ]
+    },
+    "manual_result": [
+      3,
+      11,
+      8
+    ]
   },
   {
     "meet_code": "3",
@@ -101163,7 +101208,7 @@
         "ord1_cnt": "2",
         "ord2_cnt": "2",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "2",
@@ -101181,7 +101226,7 @@
         "ord1_cnt": "3",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "3",
@@ -101343,7 +101388,7 @@
         "ord1_cnt": "3",
         "ord2_cnt": "1",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       }
     ],
     "saved_derby": {
@@ -101369,8 +101414,17 @@
         2
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        11,
+        2,
+        1
+      ]
+    },
+    "manual_result": [
+      11,
+      2,
+      1
+    ]
   },
   {
     "meet_code": "3",
