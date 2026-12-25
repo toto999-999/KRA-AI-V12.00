@@ -111576,7 +111576,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "1"
       },
       {
         "gate": "3",
@@ -111612,7 +111612,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "3"
       },
       {
         "gate": "5",
@@ -111702,7 +111702,7 @@
         "ord1_cnt": "0",
         "ord2_cnt": "0",
         "is_front": false,
-        "actual_ord": "-"
+        "actual_ord": "2"
       },
       {
         "gate": "10",
@@ -111764,8 +111764,17 @@
         7
       ],
       "high": [],
-      "result": []
-    }
+      "result": [
+        2,
+        9,
+        4
+      ]
+    },
+    "manual_result": [
+      2,
+      9,
+      4
+    ]
   },
   {
     "meet_code": "3",
